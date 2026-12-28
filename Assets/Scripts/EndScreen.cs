@@ -4,7 +4,6 @@ using UnityEngine.SceneManagement;
 public class EndScreen : MonoBehaviour
 {
     [SerializeField] GameObject panel;
-    [SerializeField] MonoBehaviour[] playerScripts; // optional, see below
 
     void Start()
     {
