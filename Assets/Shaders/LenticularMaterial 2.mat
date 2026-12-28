@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: LenticularMaterial 2
-  m_Shader: {fileID: -6465566751694194690, guid: 1d2644be2f141794babb8482850a027f, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 90a646ca3a6caa04fbf18851b278f20a, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
