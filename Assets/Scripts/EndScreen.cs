@@ -15,8 +15,6 @@ public class EndScreen : MonoBehaviour
         panel.SetActive(true);
         Time.timeScale = 0f; // freezes the scene
 
-        foreach (var s in playerScripts) s.enabled = false;
-
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
     }
