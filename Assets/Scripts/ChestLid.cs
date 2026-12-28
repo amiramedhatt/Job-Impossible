@@ -33,7 +33,7 @@ public class ChestLid : MonoBehaviour
             t += Time.deltaTime / duration;
             transform.localRotation = Quaternion.Slerp(start, target, Mathf.SmoothStep(0f, 1f, t));
 
-            if (!vfxPlayed && t >= vfxAt)   // this was missing
+            if (!vfxPlayed && t >= vfxAt)  
             {
                 vfxPlayed = true;
                 PlayVFX();
@@ -48,12 +48,6 @@ public class ChestLid : MonoBehaviour
     void PlayVFX()
     {
         Debug.Log("PlayVFX called");
-
-        if (confettiPrefab == null || vfxSpawnPoint == null)
-        {
-            Debug.LogWarning("Confetti prefab or spawn point is missing!");
-            return;
-        }
 
         GameObject fx = Instantiate(confettiPrefab, vfxSpawnPoint.position, vfxSpawnPoint.rotation);
         Destroy(fx, vfxLifetime);
